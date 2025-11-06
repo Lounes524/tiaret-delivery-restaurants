@@ -1,0 +1,17 @@
+[
+  {
+    "nom": "Pizza Tiaret",
+    "description": "Pizzas artisanales cuites au four, avec des ingrédients frais.",
+    "image": "https://res.cloudinary.com/dykqpf8mo/image/upload/restaurants/pizza-tiaret/logo.jpg",
+    "menu": [
+      "https://res.cloudinary.com/dykqpf8mo/image/upload/restaurants/pizza-tiaret/menus/1.jpg",
+      "https://res.cloudinary.com/dykqpf8mo/image/upload/restaurants/pizza-tiaret/menus/3.jpg"
+    ]
+  },
+  {
+    "nom": "Burger House",
+    "description": "Burgers classiques, frites maison et milkshakes gourmands.",
+    "image": "https://res.cloudinary.com/dykqpf8mo/image/upload/pizza-tiaret/logo.jpg",
+    "menu": ["https://res.cloudinary.com/dykqpf8mo/image/upload/restaurants/pizza-tiaret/menus/2.jpg"]
+  }
+]
